@@ -1,0 +1,79 @@
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: radial-gradient(circle, #e3f2fd 0%, #bbdefb 100%);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header h1 { color: #2e7d32; margin-top: 20px; }
+
+.game-container {
+    width: 90%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.items-zone {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 20px;
+    border-radius: 20px;
+    min-height: 100px;
+}
+
+.draggable {
+    font-size: 50px;
+    cursor: grab;
+    transition: transform 0.2s ease;
+    user-select: none;
+}
+
+.draggable:active { transform: scale(1.2); }
+
+.bins-zone {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+}
+
+.bin {
+    width: 180px;
+    height: 240px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.bin p { font-size: 0.75rem; margin-top: 5px; }
+.label { font-weight: bold; font-size: 1.1rem; }
+
+/* Colores de los botes */
+.blanco { background-color: #ffffff; color: #333; border: 2px solid #ddd; }
+.verde { background-color: #2e7d32; color: white; }
+.negro { background-color: #212121; color: white; }
+
+.face { font-size: 40px; margin-top: auto; }
+
+/* Efecto cuando pasas la basura por encima */
+.hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ffeb3b;
+}
+
+

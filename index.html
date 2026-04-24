@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Súper Reciclador - Día de la Tierra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>¡Misión: Limpiar la Tierra! 🌍</h1>
+        <p>Arrastra cada residuo al bote que le corresponde</p>
+    </header>
+
+    <div class="game-container">
+        <section class="items-zone" id="items-zone">
+            <div class="draggable" draggable="true" id="item1" data-type="blanco">🍼</div> <div class="draggable" draggable="true" id="item2" data-type="verde">🍏</div>  <div class="draggable" draggable="true" id="item3" data-type="negro">🚬</div>  <div class="draggable" draggable="true" id="item4" data-type="blanco">📦</div> <div class="draggable" draggable="true" id="item5" data-type="verde">🍌</div>  <div class="draggable" draggable="true" id="item6" data-type="blanco">📄</div> <div class="draggable" draggable="true" id="item7" data-type="negro">🥡</div>  <div class="draggable" draggable="true" id="item8" data-type="blanco">🍷</div> </section>
+
+        <section class="bins-zone">
+            <div class="bin blanco" data-accept="blanco">
+                <span class="label">Aprovechables</span>
+                
+                <div class="face">😊</div>
+            </div>
+
+            <div class="bin verde" data-accept="verde">
+                <span class="label">Orgánicos</span>
+                
+                <div class="face">😊</div>
+            </div>
+
+            <div class="bin negro" data-accept="negro">
+                <span class="label">No Aprovechables</span>
+    
+                <div class="face">😊</div>
+            </div>
+        </section>
+    </div>
+    
+
+    <script src="juego.js"></script>
+</body>
+</html>
